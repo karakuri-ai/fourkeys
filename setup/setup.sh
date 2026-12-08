@@ -72,7 +72,7 @@ fi
 if [[ ${CLEAN} == 'true' ]]
 then
     # purge all local terraform state
-    rm -rf .terraform* *.containerbuild.log terraform.tfstate* terraform.tfvars
+    rm -rf .terraform *.containerbuild.log terraform.tfstate* terraform.tfvars
 fi
 
 printf "\n"
